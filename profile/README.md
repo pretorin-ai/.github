@@ -1,12 +1,47 @@
-## Hi there 👋
+# Pretorin
 
-<!--
+**Our Mission:** Improve the quality of government software.
 
-**Here are some ideas to get you started:**
+## About Us
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+Pretorin is an AI-powered platform dedicated to creating cutting-edge government technology and enabling others to do the same. We're tackling one of the biggest barriers to innovation in government tech: the complex, opaque, and time-consuming cybersecurity compliance process.
+
+We take a two-pronged approach:
+- **Build custom software** for government agencies that need cutting-edge solutions
+- **Create tools** that help developers and vendors navigate the compliance landscape
+
+Our platform helps organizations achieve, maintain, and prove regulatory compliance for government networks faster than ever, supporting frameworks like FedRAMP, DoD RMF, NIST 800-53, and CMMC.
+
+## What Makes Us Different
+
+- **AI-First**: We harness the latest AI to automate what was previously impossible to scale—both in the custom software we build and the compliance tools we create.
+- **Transparent**: We're building in public. Our open source tools reflect our commitment to making compliance more accessible.
+- **Inclusive**: Compliance shouldn't be a privilege reserved for large enterprises. We're democratizing the authorization process for teams of all sizes.
+
+## Open Source Tools
+
+We're committed to releasing open source tools that help the government software community. As we build our AI-powered compliance platform, we'll be open-sourcing components that can benefit the broader ecosystem.
+
+### Available Now
+
+**[GovBizOps](https://github.com/pretorin-ai/govbizops)** - A comprehensive Python library and Docker-based system for collecting, analyzing, and managing government contract opportunities from SAM.gov. Features include automated data collection, NAICS code filtering, AI-powered solicitation analysis, and a web interface for browsing opportunities.
+
+### Coming Soon
+
+- AI-enhanced CI/CD pipeline integrations for automated security compliance checks
+- Cross-framework compliance mapping utilities
+- Developer tools for FedRAMP, NIST 800-53, and CMMC documentation
+
+## Get Involved
+
+We're building in public and would love your input. Whether you're a government developer, compliance professional, or someone passionate about improving government technology:
+
+- **Follow our progress**: Watch this space for new tool releases
+- **Get early access**: Visit [pretorin.com](https://pretorin.com) to sign up for early access to our platform
+- **Contribute**: As we release open source tools, we welcome contributions from the community
+
+---
+
+**Lowering the barriers while raising the bar** for government software.
+
+© 2025 Pretorin. All rights reserved.
