@@ -26,6 +26,8 @@ We're committed to releasing open source tools that help the government software
 
 **[GovBizOps](https://github.com/pretorin-ai/govbizops)** - A comprehensive Python library and Docker-based system for collecting, analyzing, and managing government contract opportunities from SAM.gov. Features include automated data collection, NAICS code filtering, AI-powered solicitation analysis, and a web interface for browsing opportunities.
 
+**[Simple CRM](https://github.com/pretorin-ai/simple-crm)** - A lightweight customer relationship management system built specifically for government technology startups. Track government contract opportunities, manage business contacts with thermal status indicators, and integrate with SAM.gov for automated opportunity imports. Built with React, TypeScript, Python, and FastAPI.
+
 ### Coming Soon
 
 - AI-enhanced CI/CD pipeline integrations for automated security compliance checks
