@@ -24,6 +24,8 @@ We're committed to releasing open source tools that help the government software
 
 ### Available Now
 
+**[Pretorin CLI](https://github.com/pretorin-ai/pretorin-cli)** - AI compliance tools for developers. A CLI and MCP server that brings high-quality compliance context into your favorite AI tools. Access enriched compliance framework data from NIST 800-53, NIST 800-171, FedRAMP, CMMC, and more. Integrates with Claude Desktop, Claude Code, Cursor, Windsurf, and other MCP-compatible AI assistants. Install with `pip install pretorin`.
+
 **[GovBizOps](https://github.com/pretorin-ai/govbizops)** - A comprehensive Python library and Docker-based system for collecting, analyzing, and managing government contract opportunities from SAM.gov. Features include automated data collection, NAICS code filtering, AI-powered solicitation analysis, and a web interface for browsing opportunities.
 
 **[Simple CRM](https://github.com/pretorin-ai/simple-crm)** - A lightweight customer relationship management system built specifically for government technology startups. Track government contract opportunities, manage business contacts with thermal status indicators, and integrate with SAM.gov for automated opportunity imports. Built with React, TypeScript, Python, and FastAPI.
