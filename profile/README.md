@@ -28,6 +28,27 @@ We're committed to releasing open source tools that help the government software
 
 **[Simple CRM](https://github.com/pretorin-ai/simple-crm)** - A lightweight customer relationship management system built specifically for government technology startups. Track government contract opportunities, manage business contacts with thermal status indicators, and integrate with SAM.gov for automated opportunity imports. Built with React, TypeScript, Python, and FastAPI.
 
+**Pretorin CLI** - A command-line tool that gives developers and AI agents access to compliance data and evidence workflows across 30+ frameworks, including NIST 800-53, NIST 800-171, FedRAMP, and CMMC. Browse controls, manage evidence, write narratives, run scans, and serve an MCP server for agent integration.
+
+Requires Python 3.10+. Install from PyPI:
+
+```bash
+# Recommended
+uv tool install pretorin
+
+# Or with pip / pipx
+pip install pretorin
+pipx install pretorin
+```
+
+Verify the install:
+
+```bash
+pretorin version
+```
+
+📖 **[Read the docs →](https://pretorin-ai.github.io/pretorin-cli/)**
+
 ### Coming Soon
 
 - AI-enhanced CI/CD pipeline integrations for automated security compliance checks

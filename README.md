@@ -1,20 +1,24 @@
-# Pretorin AI
+# pretorin-ai/.github
 
-Welcome to Pretorin AI's GitHub profile. We build innovative tools and solutions for modern businesses.
+This repository holds organization-level GitHub configuration for **Pretorin AI**. It is not a product — it exists to control what shows up across the org on GitHub.
 
-## Projects
+## The org profile page
 
-### [Simple CRM](https://github.com/pretorin-ai/simple-crm)
+The file that matters here is [`profile/README.md`](./profile/README.md). GitHub renders it as the **public org profile page** at [github.com/pretorin-ai](https://github.com/pretorin-ai) — it's the first thing visitors see. The `README.md` you're reading now is *not* shown there; it's only visible to people who open this repo directly.
 
-A lightweight customer relationship management system built specifically for government technology startups. Simple CRM enables organizations to track government contract opportunities and manage business contacts through an integrated web application.
+## Updating the profile README
 
-**Key Features:**
-- Contact Management with thermal status tracking (hot/warm/cold)
-- Contract opportunity tracking with deadlines and links
-- Follow-up system with date tracking
-- Communication logging across multiple channels
-- Multi-user support with administrative controls
-- RESTful API with JWT and API key authentication
-- SAM.gov integration for automated government contract opportunity imports
+1. Edit [`profile/README.md`](./profile/README.md) — **not** this file.
+2. Commit and push to `main`. The public profile page updates automatically; there's no build or deploy step.
+3. Verify the result at [github.com/pretorin-ai](https://github.com/pretorin-ai).
 
-**Tech Stack:** React, TypeScript, Vite, Python, FastAPI, SQLite, SQLAlchemy
+### Conventions
+
+- **Public, high-visibility surface.** Anything added here is indexed and discoverable. Don't reference private repos, internal URLs, or anything not meant for a general audience.
+- **Tools with public repos** go under **Open Source Tools → Available Now** with a direct repo link.
+- **Tools without a public repo** (e.g. the CLI, whose source repo is private) should *not* link the repo. Instead, point users to the docs and a public install path (e.g. PyPI). The Pretorin CLI entry follows this pattern: install commands + a link to the docs at <https://pretorin-ai.github.io/pretorin-cli/>, with no repo link.
+- **Keep install commands in sync with the docs.** When the CLI install instructions change at the [docs site](https://pretorin-ai.github.io/pretorin-cli/getting-started/installation.html), update the snippet in `profile/README.md` to match. Only include install methods that work without repo access (PyPI via `uv`/`pip`/`pipx`) — skip Docker and dev-setup steps that require cloning the private repo.
+
+## Other org configuration
+
+Additional org-wide GitHub defaults (issue templates, funding, etc.) can live in this repo per [GitHub's community health file conventions](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file).
